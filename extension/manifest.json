@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Bookmarks MCP Bridge",
+  "version": "1.0.0",
+  "description": "Relie les favoris de Chrome à un serveur MCP local (recherche et nettoyage par Claude).",
+  "minimum_chrome_version": "120",
+  "permissions": ["bookmarks", "alarms"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Bookmarks MCP Bridge"
+  }
+}
